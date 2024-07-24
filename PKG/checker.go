@@ -1,4 +1,4 @@
-package pushswap
+package functions
 
 import (
 	"fmt"
@@ -6,6 +6,14 @@ import (
 	"strconv"
 	"strings"
 )
+
+type Stack []int
+
+type Memory struct {
+    a Stack
+    b Stack
+}
+
 
 // main is the entry point of the program
 func main() {

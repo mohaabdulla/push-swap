@@ -16,8 +16,10 @@ func main() {
 	arg := os.Args[1]
 	strNumbers := strings.Fields(arg)
     //TODO: modify the str (spaces)
+
 	stack_A := make([]int, len(strNumbers))
-    //FIXME (will be user later) stack_B := make([]int, len(strNumbers)) 
+
+    // FIXME (will be user later) stack_B := make([]int, len(strNumbers)) 
 	for i, strNum := range strNumbers {
 		num, err := strconv.Atoi(strNum)
 		if err != nil {

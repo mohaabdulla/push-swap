@@ -1,4 +1,4 @@
-package pushswap
+package functions
 
 import "fmt"
 
